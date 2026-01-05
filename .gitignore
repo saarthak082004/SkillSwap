@@ -1,0 +1,16 @@
+# root dependencies
+node_modules/
+
+# client dependencies
+skillswap-client/node_modules/
+
+# env files
+.env
+.env.local
+
+# editor
+.vscode/
+
+# build
+build/
+dist/

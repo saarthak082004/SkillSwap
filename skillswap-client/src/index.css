@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Custom Animations */
+.fade-in {
+  @apply animate-fade;
+}
+
+/* Glassmorphism */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.rounded-glass {
+  @apply rounded-2xl p-4;
+}
+
+/* Gradient Background */
+.hero-gradient {
+  @apply bg-gradient-to-r from-primary via-blue-500 to-secondary;
+}
